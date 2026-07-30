@@ -1,0 +1,17 @@
+{
+  "appId": "uz.irregularverbs.master",
+  "appName": "Irregular Verbs Master",
+  "webDir": "dist",
+  "backgroundColor": "#14123A",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 800,
+      "backgroundColor": "#14123A",
+      "androidSplashResourceName": "splash",
+      "showSpinner": false
+    }
+  }
+}
